@@ -9,7 +9,7 @@ I'm training in **Cybersecurity with AI Tools at Per Scholas** (through March 20
 
 ## Roadmap
 
-![Lab mission board: training and Security+ in progress, five home labs not started yet, goal is a SOC Analyst or Help Desk role](lab-board.svg)
+![Lab mission board: completed Google AI Essentials, Cisco Network Defense modules, NY security guard license, FDNY F-02 and OSHA 30 / SST training; training and Security+ in progress, five home labs not started yet, goal is a SOC Analyst or Help Desk role](lab-board.svg)
 
 ## Skills I'm building
 - Security+ concepts, network defense, access control (RBAC, ACLs, AAA)
