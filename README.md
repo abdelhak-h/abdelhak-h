@@ -12,6 +12,7 @@ I'm training in **Cybersecurity with AI Tools at Per Scholas** (through March 20
 
 ## Projects
 - [SecForge Cyber Exam Prep](https://github.com/abdelhak-h/secforge-cyber-exam-prep): an Android app (Kotlin) for Security+ practice
+- [Design portfolio website](https://haddani.design) ([code](https://github.com/abdelhak-h/portfolio)): my 2D/3D interior and exterior design portfolio, a responsive site in HTML, CSS and JavaScript
 
 ## What I bring from earlier work
 - **Physical security:** incident response and reporting, access control, monitoring
