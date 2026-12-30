@@ -10,9 +10,19 @@ I'm training in **Cybersecurity with AI Tools at Per Scholas** (through March 20
 ## Roadmap
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[Per Scholas training] --> B[CompTIA Security+] --> C[Home labs] --> D[SOC / Help Desk role]
+  C --> L1[Wireshark traffic analysis]:::todo
+  C --> L2[Active Directory]:::todo
+  C --> L3[osTicket help desk]:::todo
+  C --> L4[PowerShell user script]:::todo
+  C --> L5[Wazuh log monitoring]:::todo
+  classDef todo fill:#6e7681,color:#fff,stroke:#8b949e
+  classDef doing fill:#9a6700,color:#fff,stroke:#d29922
+  classDef done fill:#1a7f37,color:#fff,stroke:#3fb950
 ```
+
+**Lab status:** gray = not started, yellow = in progress, green = completed
 
 ## Skills I'm building
 - Security+ concepts, network defense, access control (RBAC, ACLs, AAA)
