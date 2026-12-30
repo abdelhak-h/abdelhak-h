@@ -3,7 +3,7 @@
 Career changer moving into **IT and cybersecurity**, based in New York City.
 I'm training in **Cybersecurity with AI Tools at Per Scholas** (through March 2027) and preparing for **CompTIA Security+**.
 
-**Looking for:** entry-level Help Desk / IT Support or IT Operations roles, to build experience toward SOC Analyst work and cybersecurity with AI tools.
+**Looking for:** Help Desk, IT Support, IT Operations or any entry-level IT role, to build experience toward SOC Analyst work and cybersecurity with AI tools.
 
 ![Security+](https://img.shields.io/badge/Security%2B-in%20progress-c8102e?style=flat-square&logo=comptia&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679a7?style=flat-square&logo=wireshark&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1ba0d7?style=flat-square&logo=cisco&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white)
 
