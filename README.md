@@ -11,11 +11,11 @@ I'm training in **Cybersecurity with AI Tools at Per Scholas** (through March 20
 
 ```mermaid
 flowchart TD
-  A[Per Scholas training] --> B[CompTIA Security+] --> LABS
+  A["&nbsp;&nbsp;&nbsp;Per Scholas&nbsp;&nbsp;&nbsp;"] --> B["&nbsp;&nbsp;&nbsp;Security+&nbsp;&nbsp;&nbsp;"] --> LABS
   subgraph LABS [Home labs]
-    L1[Wireshark traffic analysis]:::todo ~~~ L2[Active Directory]:::todo ~~~ L3[osTicket help desk]:::todo ~~~ L4[PowerShell user script]:::todo ~~~ L5[Wazuh log monitoring]:::todo
+    L1["&nbsp;&nbsp;&nbsp;Wireshark&nbsp;&nbsp;&nbsp;"]:::todo ~~~ L2["&nbsp;&nbsp;&nbsp;Active Directory&nbsp;&nbsp;&nbsp;"]:::todo ~~~ L3["&nbsp;&nbsp;&nbsp;osTicket&nbsp;&nbsp;&nbsp;"]:::todo ~~~ L4["&nbsp;&nbsp;&nbsp;PowerShell&nbsp;&nbsp;&nbsp;"]:::todo ~~~ L5["&nbsp;&nbsp;&nbsp;Wazuh&nbsp;&nbsp;&nbsp;"]:::todo
   end
-  LABS --> D[SOC / Help Desk role]
+  LABS --> D["&nbsp;&nbsp;&nbsp;SOC / Help Desk&nbsp;&nbsp;&nbsp;"]
   classDef todo fill:#6e7681,color:#fff,stroke:#8b949e
   classDef doing fill:#9a6700,color:#fff,stroke:#d29922
   classDef done fill:#1a7f37,color:#fff,stroke:#3fb950
