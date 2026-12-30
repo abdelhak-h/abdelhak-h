@@ -5,14 +5,26 @@ I'm training in **Cybersecurity with AI Tools at Per Scholas** (through March 20
 
 **Looking for:** entry-level SOC Analyst, Help Desk / IT Support, or IT Operations roles.
 
+![Security+](https://img.shields.io/badge/Security%2B-in%20progress-c8102e?style=flat-square&logo=comptia&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679a7?style=flat-square&logo=wireshark&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1ba0d7?style=flat-square&logo=cisco&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7f52ff?style=flat-square&logo=kotlin&logoColor=white)
+
+## Roadmap
+
+```mermaid
+flowchart LR
+  A[Per Scholas training] --> B[CompTIA Security+] --> C[Home labs] --> D[SOC / Help Desk role]
+```
+
 ## Skills I'm building
 - Security+ concepts, network defense, access control (RBAC, ACLs, AAA)
 - Wireshark, Cisco Packet Tracer, NetFlow, Linux CLI
 - Hands-on practice with TryHackMe and LetsDefend
 
 ## Projects
-- [SecForge Cyber Exam Prep](https://github.com/abdelhak-h/secforge-cyber-exam-prep): an Android app (Kotlin) for Security+ practice
-- [Design portfolio website](https://haddani.design) ([code](https://github.com/abdelhak-h/portfolio)): my 2D/3D interior and exterior design portfolio, a responsive site in HTML, CSS and JavaScript
+
+| Project | What it is | Status |
+|---|---|---|
+| [SecForge Cyber Exam Prep](https://github.com/abdelhak-h/secforge-cyber-exam-prep) | Android app (Kotlin) for certification practice | In progress |
+| [Design portfolio website](https://haddani.design) ([code](https://github.com/abdelhak-h/portfolio)) | 2D/3D interior and exterior design portfolio in HTML, CSS and JavaScript | Live |
 
 ## What I bring from earlier work
 - **Physical security:** incident response and reporting, access control, monitoring
