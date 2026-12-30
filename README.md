@@ -11,12 +11,11 @@ I'm training in **Cybersecurity with AI Tools at Per Scholas** (through March 20
 
 ```mermaid
 flowchart TD
-  A[Per Scholas training] --> B[CompTIA Security+] --> C[Home labs] --> D[SOC / Help Desk role]
-  C --> L1[Wireshark traffic analysis]:::todo
-  C --> L2[Active Directory]:::todo
-  C --> L3[osTicket help desk]:::todo
-  C --> L4[PowerShell user script]:::todo
-  C --> L5[Wazuh log monitoring]:::todo
+  A[Per Scholas training] --> B[CompTIA Security+] --> LABS
+  subgraph LABS [Home labs]
+    L1[Wireshark traffic analysis]:::todo ~~~ L2[Active Directory]:::todo ~~~ L3[osTicket help desk]:::todo ~~~ L4[PowerShell user script]:::todo ~~~ L5[Wazuh log monitoring]:::todo
+  end
+  LABS --> D[SOC / Help Desk role]
   classDef todo fill:#6e7681,color:#fff,stroke:#8b949e
   classDef doing fill:#9a6700,color:#fff,stroke:#d29922
   classDef done fill:#1a7f37,color:#fff,stroke:#3fb950
