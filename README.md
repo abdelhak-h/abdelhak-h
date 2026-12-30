@@ -9,7 +9,9 @@ I'm training in **Cybersecurity with AI Tools at Per Scholas** (through March 20
 
 ## Roadmap
 
-![Lab mission board: completed Google AI Essentials, Cisco Network Defense modules, NY security guard license, FDNY F-02 and OSHA 30 / SST training; training and Security+ in progress, five home labs not started yet, goal is a SOC Analyst or Help Desk role](lab-board-v2.svg)
+![Lab mission board. Completed: Cisco Network Defense, Google AI Fundamentals, Networking Basics, Creating Compelling Reports, Engaging Stakeholders for Success, Operating Systems Basics, Computer Hardware Basics, NY security guard license, FDNY F-02, OSHA 30 / SST. In progress: Per Scholas and Security+. Five home labs not started.](lab-board-v3.svg)
+
+[Verify my badges on Credly](https://www.credly.com/users/abdelhak-haddani)
 
 ## Skills I'm building
 - Security+ concepts, network defense, access control (RBAC, ACLs, AAA)
