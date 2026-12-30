@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Abdelhak H.
 
-<!--
-**abdelhak-h/abdelhak-h** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Career changer moving into **IT and cybersecurity**, based in New York City.
+I'm training in **Cybersecurity with AI Tools at Per Scholas** (through March 2027) and preparing for **CompTIA Security+**.
 
-Here are some ideas to get you started:
+**Looking for:** entry-level SOC Analyst, Help Desk / IT Support, or IT Operations roles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills I'm building
+- Security+ concepts, network defense, access control (RBAC, ACLs, AAA)
+- Wireshark, Cisco Packet Tracer, NetFlow, Linux CLI
+- Hands-on practice with TryHackMe and LetsDefend
+
+## Projects
+- [SecForge Cyber Exam Prep](https://github.com/abdelhak-h/secforge-cyber-exam-prep): an Android app (Kotlin) for Security+ practice
+
+## What I bring from earlier work
+- **Physical security:** incident response and reporting, access control, monitoring
+- **CAD drafting:** attention to detail, technical diagrams, structured troubleshooting
+
+## Languages
+English, French, Arabic, Tamazight (conversational)
